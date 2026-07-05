@@ -1,0 +1,14 @@
+{
+  "name": "clickfit",
+  "version": "1.0.0",
+  "description": "ClickFit one-page fitness site with Node.js image upload backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1"
+  }
+}
